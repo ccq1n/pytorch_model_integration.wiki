@@ -12,5 +12,6 @@ https://arxiv.org/abs/1707.01629
 
 DPN在图片分类领域效果显著，主要是融合了ResNeXt与DenseNet的优点。
 
+[新图片](images/dpn_arch.png)
 
 ### 技术总结
