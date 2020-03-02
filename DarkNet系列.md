@@ -1,0 +1,1 @@
+DarkNet用于Yolo目标检测算法，其中不同的Yolo版本对应了不同的backbone，用于更好的提取图像当中的特征。
